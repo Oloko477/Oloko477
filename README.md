@@ -1,16 +1,13 @@
-## Hi there 👋
+Olá! Bem-vindo ao meu perfil.
 
-<!--
-**Oloko477/Oloko477** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo Adriano e atualmente estou cursando Análise e Desenvolvimento de Sistemas (ADS) e Eletroeletrônica.
 
-Here are some ideas to get you started:
+Na programação, estou estudando principalmente Python, desenvolvendo projetos e aprimorando meus conhecimentos em lógica de programação, automação e desenvolvimento de aplicações.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Também tenho grande interesse por Arduino e eletrônica. Já desenvolvi alguns projetos utilizando sensores, LEDs, botões, buzzer e comunicação entre Arduino e Python.
+
+Meu objetivo é continuar me desenvolvendo nas áreas de programação, eletrônica e automação, buscando unir esses conhecimentos para criar projetos cada vez mais completos e funcionais.
+
+Aqui no meu perfil, compartilho alguns dos projetos que estou desenvolvendo e aprendizados ao longo dessa jornada.
+
+GitHub: [seu link aqui]
